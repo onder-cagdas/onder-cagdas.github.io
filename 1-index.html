@@ -1,0 +1,161 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Önder Çağdaş | Özçelik Makine</title>
+<meta name="description" content="Önder Çağdaş, Sales Manager, Özçelik Makine. Aluminum and PVC profile machines.">
+<style>
+@font-face{font-family:'Cairo';font-weight:400;font-display:swap;src:url(cairo-400.ttf) format('truetype')}
+@font-face{font-family:'Cairo';font-weight:700;font-display:swap;src:url(cairo-700.ttf) format('truetype')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(inter-400.ttf) format('truetype')}
+@font-face{font-family:'Inter';font-weight:700;font-display:swap;src:url(inter-700.ttf) format('truetype')}
+:root{--navy:#10253f;--navy2:#1b3a5c;--orange:#e8741a;--green:#1fa855;--bg:#f3f5f8;--ink:#1a2433;--mut:#5b6677}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html[lang=ar] body,html[lang=ar] input,html[lang=ar] select,html[lang=ar] textarea,html[lang=ar] .btn{font-family:Cairo,Inter,sans-serif}
+body{font-family:Inter,Cairo,system-ui,sans-serif;color:var(--ink);background:var(--bg);padding-bottom:84px;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;direction:ltr}
+.logo{height:34px;width:auto}
+.lang{display:flex;direction:ltr;gap:6px;justify-content:flex-end;padding:14px 0}
+.lang a{padding:6px 14px;border-radius:99px;border:1px solid #ffffff55;color:#fff;text-decoration:none;font-size:14px}
+.lang a.on{background:#fff;color:var(--navy)}
+.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding-bottom:44px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset-inline-end:-80px;top:40px;width:260px;height:260px;border-radius:50%;background:#ffffff0d}
+.pic{width:124px;height:124px;border-radius:50%;border:4px solid #fff;background:#2c4f78;color:#fff;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:700;overflow:hidden;margin-top:6px;box-shadow:0 4px 18px #0006;direction:ltr}
+.pic img{width:100%;height:100%;object-fit:cover}
+.badge{display:inline-block;background:#ffffff1f;border-radius:99px;padding:5px 14px;font-size:13px;margin-top:10px}
+.hero h1{font-size:36px;line-height:1.2;margin:14px 0 4px}
+.role{font-size:18px;opacity:.9}
+.pitch{margin-top:14px;font-size:17px;max-width:560px;opacity:.95}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:12px;font-weight:700;font-size:17px;text-decoration:none;color:#fff;border:0;cursor:pointer;font-family:inherit}
+.call{background:var(--orange)}.wa{background:var(--green)}
+.btn svg{width:22px;height:22px;fill:currentColor}
+.num{display:flex;direction:ltr;unicode-bidi:isolate;justify-content:center;gap:.4em;margin-top:18px;font-size:22px;font-weight:700;letter-spacing:.5px;width:max-content;margin-inline:0}
+.num span{display:inline-block;direction:ltr}
+section{padding:40px 0}
+h2{font-size:24px;color:var(--navy2);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 1px 6px #0f1f3314}
+.ic{width:46px;height:46px;border-radius:12px;background:#e9eef5;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ic svg{width:26px;height:26px;stroke:var(--navy2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:18px;color:var(--navy2);margin-bottom:4px;direction:ltr;text-align:start}
+.card p{font-size:14.5px;color:var(--mut)}
+.stats{background:#fff}
+.stats .grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));text-align:center}
+.stat b{display:block;white-space:nowrap;font-size:27px;color:var(--orange);direction:ltr}
+.stat span{font-size:14px;color:var(--mut)}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{background:#fff;border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 1px 6px #0f1f3314}
+.step:before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--navy2);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+form{background:#fff;border-radius:14px;padding:20px;box-shadow:0 1px 6px #0f1f3314;display:grid;gap:12px}
+label{font-size:14px;font-weight:600;display:grid;gap:5px}
+input,select,textarea{font:inherit;padding:12px;border:1px solid #cfd6e0;border-radius:10px;width:100%;background:#fff}
+textarea{min-height:80px}
+.note{font-size:13px;color:var(--mut)}
+.links a{display:inline-block;margin-inline-end:18px;font-weight:700;color:var(--navy2)}
+footer{text-align:center;font-size:12px;color:var(--mut);padding:20px 20px 10px}
+.bar{position:fixed;inset-inline:0;bottom:0;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -2px 12px #0002;z-index:9}
+.bar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:16px}
+@media(min-width:700px){.hero h1{font-size:46px}}
+
+.herogrid{display:grid;gap:22px;align-items:center;padding:14px 0 6px}
+.contactcard{background:#ffffff14;border:1px solid #ffffff26;border-radius:18px;padding:22px;backdrop-filter:blur(4px)}
+.contactcard .cta{margin-top:0;flex-direction:column}
+.contactcard .btn{justify-content:center;width:100%}
+.contactcard .num{margin:18px auto 0;width:max-content;max-width:100%}
+.hero{padding-bottom:36px}
+section{padding:44px 0}
+h2{font-size:26px;margin-bottom:22px;position:relative;padding-bottom:12px}
+h2:after{content:"";position:absolute;inset-inline-start:0;bottom:0;width:44px;height:4px;border-radius:4px;background:var(--orange)}
+.grid{grid-template-columns:1fr}
+.card{height:100%}
+.stats .grid{grid-template-columns:repeat(2,1fr);gap:22px 10px}
+.steps{grid-template-columns:1fr}
+form{max-width:640px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}.stats .grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){
+ .wrap{max-width:1080px;padding:0 32px}
+ body{padding-bottom:0}.bar{display:none}
+ .logo{height:44px}
+ .herogrid{grid-template-columns:1.25fr 0.75fr;gap:56px;padding:34px 0 20px}
+ .hero h1{font-size:54px}.role{font-size:22px}.pitch{font-size:19px;max-width:520px}
+ .hero{padding-bottom:64px}
+ .contactcard{padding:30px}
+ section{padding:64px 0}
+ h2{font-size:30px}
+ .grid{grid-template-columns:repeat(4,1fr);gap:18px}
+ .steps{grid-template-columns:repeat(3,1fr);gap:18px}
+ .step{flex-direction:column;align-items:flex-start;padding:22px}
+ .formrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ form{max-width:760px}
+ footer{padding:28px}
+}
+@media(max-width:899px){.formrow{display:grid;gap:12px}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<div class="topbar"><img class="logo" src="logo.png" alt="Özçelik Makine"><nav class="lang"><a href="?lang=ar" id="l-ar">العربية</a><a href="?lang=tr" id="l-tr">Türkçe</a><a href="?lang=en" id="l-en">English</a></nav></div>
+<div class="herogrid"><div class="heromain"><span class="badge" id="badge"></span>
+<h1 id="name"></h1><div class="role" id="role"></div><p class="pitch" id="pitch"></p></div>
+<div class="contactcard"><div class="cta">
+<a class="btn call" href="tel:+905533433351"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.56 3.5a1 1 0 01-.25 1z"/></svg><span id="call"></span></a>
+<a class="btn wa" href="https://wa.me/905533433351"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.4 0 .5l-.4.600-.3.400c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.1.5.2.5.3.100.2.100.7-.1 1.300z"/></svg><span id="wa"></span></a></div>
+<div class="num" id="num"><span>+90</span><span>553</span><span>343</span><span>33</span><span>51</span></div></div>
+</div></header>
+
+<section><div class="wrap"><h2 id="h-prod"></h2><div class="grid" id="prod"></div></div></section>
+<section class="stats"><div class="wrap"><h2 id="h-trust"></h2><div class="grid" id="stats"></div></div></section>
+<section><div class="wrap"><h2 id="h-how"></h2><div class="steps" id="steps"></div></div></section>
+<section id="inq"><div class="wrap"><h2 id="h-form"></h2>
+<form id="f"><div class="formrow"><label><span id="t-name"></span><input id="i-name" required></label>
+<label><span id="t-comp"></span><input id="i-comp"></label></div>
+<div class="formrow"><label><span id="t-cty"></span><input id="i-cty"></label>
+<label><span id="t-mach"></span><select id="i-mach"><option>ALCOR</option><option>GARNET</option><option>LEPUS</option><option>ORBIT V</option><option id="o-un"></option></select></label></div>
+<label><span id="t-msg"></span><textarea id="i-msg"></textarea></label>
+<button class="btn wa" type="submit" style="justify-content:center"><span id="send"></span></button>
+<p class="note" id="fnote"></p></form></div></section>
+<section><div class="wrap"><h2 id="h-more"></h2><p class="links"><a href="https://www.ozcelik.com/" id="site"></a><a href="https://www.ozcelik.com/wp-content/uploads/2025/03/Technical-catalog.pdf" id="cat"></a></p></div></section>
+<footer id="foot"></footer>
+<div class="bar"><a class="btn call" href="tel:+905533433351"><span id="call2"></span></a><a class="btn wa" href="https://wa.me/905533433351"><span id="wa2"></span></a></div>
+<script>
+const I={a:'<svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V8l7-4 7 4v12M9 20v-6h6v6"/></svg>',
+g:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>',
+l:'<svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 12h18M8 6v12"/></svg>',
+o:'<svg viewBox="0 0 24 24"><path d="M4 18l6-12 4 8 3-4 3 8z"/></svg>'};
+const T={
+ar:{dir:'rtl',badge:'مدير المبيعات',name:'اوندار تشغداش',role:'أوزتشليك ماكينة (Özçelik Makine)',pitch:'ماكينات قص ومعالجة مقاطع الألمنيوم وPVC لمصانع الأبواب والنوافذ. تواصل معي مباشرة للحصول على عرض سعر.',call:'اتصل الآن',wa:'واتساب',
+hp:'خطوط الماكينات',ht:'لماذا أوزتشليك؟',hh:'كيف نبدأ؟',hf:'أرسل استفسارك على واتساب',hm:'المزيد من المعلومات',
+p:[['a','ALCOR','قص ومعالجة السطح والتفريز النهائي لمقاطع الألمنيوم وPVC.'],['g','GARNET','مراكز تفريز CNC لقنوات المياه والثقب والتفريز الشامل.'],['l','LEPUS','ماكينات CNC لفتح قنوات V على الألواح والصفائح المركبة.'],['o','ORBIT V','تنظيف زوايا وأسطح PVC بعد اللحام بوحدتين مستقلتين.']],
+s:[['1980','سنة التأسيس'],['53','دولة نصدّر إليها'],['20,000 m²','مساحة المصنع المغطاة'],['198','موظفًا (2024)']],
+st:['أخبرني بنوع الأبواب والنوافذ التي تنتجها والكميات.','أرشح لك الماكينة المناسبة وأرسل الكتالوج الفني.','أجهّز لك عرض السعر والتفاصيل.'],
+tn:'الاسم',tc:'الشركة',ty:'البلد',tm:'الماكينة المطلوبة',tg:'رسالتك',un:'لست متأكدًا',send:'أرسل على واتساب',fn:'سيفتح واتساب برسالة جاهزة. لن يُرسل شيء قبل أن تضغط إرسال.',site:'الموقع الرسمي',cat:'الكتالوج الفني',
+foot:'صفحة تعريفية لمدير المبيعات. العلامة والمنتجات لأوزتشليك ماكينة.',
+wm:(n,c,y,m,g)=>`مرحباً أستاذ اوندار، أنا ${n}${c?' من شركة '+c:''}${y?' ('+y+')':''}. مهتم بماكينة: ${m}.${g?' '+g:''}`},
+tr:{dir:'ltr',badge:'Satış Müdürü',name:'Önder Çağdaş',role:'Özçelik Makine',pitch:'Kapı ve pencere üreticileri için alüminyum ve PVC profil kesme ve işleme makineleri. Teklif için doğrudan bana ulaşın.',call:'Hemen Ara',wa:'WhatsApp',
+hp:'Makine Serileri',ht:'Neden Özçelik?',hh:'Nasıl Başlarız?',hf:'WhatsApp ile soru gönderin',hm:'Daha fazla bilgi',
+p:[['a','ALCOR','Alüminyum ve PVC profiller için kesme, yüzey işleme ve uç frezeleme.'],['g','GARNET','Su kanalı, delme ve komple frezeleme için CNC işleme merkezleri.'],['l','LEPUS','Panel ve kompozit levhalarda V kanal açan CNC makineleri.'],['o','ORBIT V','Kaynak sonrası PVC köşe ve yüzey temizleme, iki bağımsız ünite.']],
+s:[['1980','kuruluş yılı'],['53','ülkeye ihracat'],['20.000 m²','kapalı üretim alanı'],['198','çalışan (2024)']],
+st:['Ürettiğiniz kapı/pencere tipini ve kapasitenizi anlatın.','Size uygun makineyi önerir, teknik kataloğu gönderirim.','Teklifinizi ve detayları hazırlarım.'],
+tn:'Ad Soyad',tc:'Şirket',ty:'Ülke',tm:'İlgilendiğiniz makine',tg:'Mesajınız',un:'Emin değilim',send:'WhatsApp ile Gönder',fn:'WhatsApp hazır bir mesajla açılır. Siz göndere basmadan hiçbir şey gönderilmez.',site:'Resmi Web Sitesi',cat:'Teknik Katalog',
+foot:'Satış müdürü tanıtım sayfası. Marka ve ürünler Özçelik Makine\'ye aittir.',
+wm:(n,c,y,m,g)=>`Merhaba Önder Bey, ben ${n}${c?', '+c+' şirketinden':''}${y?' ('+y+')':''}. Şu makineyle ilgileniyorum: ${m}.${g?' '+g:''}`},
+en:{dir:'ltr',badge:'Sales Manager',name:'Önder Çağdaş',role:'Özçelik Makine',pitch:'Aluminum and PVC profile cutting and processing machines for door and window manufacturers. Contact me directly for a quote.',call:'Call Now',wa:'WhatsApp',
+hp:'Machine Lines',ht:'Why Özçelik?',hh:'How We Start',hf:'Send an inquiry on WhatsApp',hm:'More information',
+p:[['a','ALCOR','Cutting, surface treatment and end milling for aluminum and PVC profiles.'],['g','GARNET','CNC machining centers for water channels, punching and full milling.'],['l','LEPUS','CNC machines that cut V-grooves in panels and composite sheets.'],['o','ORBIT V','PVC corner and surface cleaning after welding, with two independent units.']],
+s:[['1980','founded'],['53','countries exported to'],['20,000 m²','closed factory area'],['198','employees (2024)']],
+st:['Tell me what doors and windows you make and your volume.','I recommend the right machine and send the technical catalog.','I prepare your quote and details.'],
+tn:'Your name',tc:'Company',ty:'Country',tm:'Machine of interest',tg:'Your message',un:'Not sure yet',send:'Send on WhatsApp',fn:'WhatsApp opens with a ready message. Nothing is sent until you press send.',site:'Official Website',cat:'Technical Catalog',
+foot:'Sales manager introduction page. Brand and products belong to Özçelik Makine.',
+wm:(n,c,y,m,g)=>`Hello Mr. Önder, I am ${n}${c?' from '+c:''}${y?' ('+y+')':''}. I am interested in: ${m}.${g?' '+g:''}`}};
+let l=new URLSearchParams(location.search).get('lang');if(!T[l])l='ar';const t=T[l];
+document.documentElement.lang=l;document.documentElement.dir=t.dir;document.getElementById('l-'+l).classList.add('on');
+const S=(i,v)=>document.getElementById(i).textContent=v;
+S('badge',t.badge);S('name',t.name);S('role',t.role);S('pitch',t.pitch);S('call',t.call);S('wa',t.wa);S('call2',t.call);S('wa2',t.wa);
+S('h-prod',t.hp);S('h-trust',t.ht);S('h-how',t.hh);S('h-form',t.hf);S('h-more',t.hm);
+S('t-name',t.tn);S('t-comp',t.tc);S('t-cty',t.ty);S('t-mach',t.tm);S('t-msg',t.tg);S('o-un',t.un);S('send',t.send);S('fnote',t.fn);S('site',t.site);S('cat',t.cat);S('foot',t.foot);
+document.getElementById('prod').innerHTML=t.p.map(x=>`<div class="card"><div class="ic">${I[x[0]]}</div><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join('');
+document.getElementById('stats').innerHTML=t.s.map(x=>`<div class="stat"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+document.getElementById('steps').innerHTML=t.st.map(x=>`<div class="step">${x}</div>`).join('');
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const v=i=>document.getElementById(i).value.trim();
+location.href='https://wa.me/905533433351?text='+encodeURIComponent(t.wm(v('i-name'),v('i-comp'),v('i-cty'),v('i-mach'),v('i-msg')));};
+</script></body></html>
